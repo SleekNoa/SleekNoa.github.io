@@ -16,7 +16,7 @@ docs/self-assessment.md
 
 # Code Review
 
-INSERT_YOUTUBE_LINK
+https://youtu.be/T4pwHb6YT5c
 
 The code review evaluates the original HotSpot application, identifies design limitations, and establishes the enhancement plan completed throughout CS-499.
 
