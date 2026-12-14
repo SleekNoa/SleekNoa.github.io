@@ -16,6 +16,7 @@ The featured artifact is the HotSpot Android application originally developed in
 
 # Code Review
 
+[View Code Review](docs/code-review.md)  
 [Watch Code Review Video](https://youtu.be/T4pwHb6YT5c)
 
 The code review evaluates the original HotSpot application, identifies design limitations, and establishes the enhancement plan completed throughout CS-499.
@@ -48,7 +49,7 @@ Enhancements:
 
 ## Algorithms and Data Structures
 
-[View algorithms Enhancement](docs/module2-algorithms.md)
+[View Algorithms and Data Structures Enhancement](docs/module2-algorithms.md)
 
 Enhancements:
 
@@ -68,7 +69,7 @@ Complexities:
 
 ## Databases
 
-[View database Enhancement](docs/module3-databases.md)
+[View Database Enhancement](docs/module3-databases.md)
 
 Enhancements:
 
@@ -83,7 +84,7 @@ Enhancements:
 
 # Testing and Validation
 
-[View testing validation](docs/testing-validation.md)
+[View Testing and Validation](docs/testing-validation.md)
 
 Implemented automated tests covering:
 
@@ -98,7 +99,7 @@ Implemented automated tests covering:
 
 # Final Enhanced Artifact
 
-docs/final-artifact.md
+[View Final Enhanced Artifact](docs/final-artifact.md)
 
 Major Features:
 
@@ -113,6 +114,8 @@ Major Features:
 
 # Program Outcomes
 
+[View Program Outcomes Alignment](docs/program-outcomes.md)
+
 | Outcome | Evidence |
 |----------|----------|
 | Outcome 1 | Software Design Enhancement |
@@ -122,9 +125,6 @@ Major Features:
 | Outcome 5 | Search Algorithms and Database Design |
 
 ---
-
-# About Me
-
 
 # About Me
 
