@@ -125,6 +125,14 @@ Major Features:
 
 # About Me
 
-I currently work as an Electro-Mechanical Designer supporting aerospace systems development in Cedar Rapids, Iowa.
 
-(Paste your current biography here.)
+# About Me
+
+I currently work as an Electro-Mechanical Designer supporting aerospace systems development in Cedar Rapids, Iowa. My responsibilities include creating and maintaining engineering documentation, developing product definitions, and collaborating with multidisciplinary teams to support complex aerospace programs.
+
+My long-term goal is to transition into software, systems, or embedded engineering roles where I can combine my engineering background with advanced software development and system integration expertise. Throughout my Computer Science degree, I have developed skills in software development, database management, debugging, testing, secure coding practices, API development, and modern development tools and environments.
+
+This ePortfolio highlights my growth as a software developer through the enhancement of the HotSpot Android application. The included artifacts demonstrate skills in software design and engineering, algorithms and data structures, database development, software testing, and security. Through these enhancements, I focused on creating reliable, maintainable, and user-centered solutions while applying industry best practices and demonstrating the Computer Science program outcomes.
+
+My professional interests include embedded systems, automation, aerospace software, systems engineering, software integration, and verification and validation activities. As modern aerospace systems continue to become more software driven, I aim to leverage both my engineering and software development experience to contribute to the design, integration, testing, and sustainment of complex mission-critical systems.
+
