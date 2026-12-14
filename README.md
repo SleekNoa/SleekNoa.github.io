@@ -8,23 +8,23 @@ The featured artifact is the HotSpot Android application originally developed in
 
 ---
 
-# Professional Self-Assessment
+## Professional Self-Assessment
 
-docs/self-assessment.md
+[View Professional Self-Assessment](docs/self-assessment.md)
 
 ---
 
 # Code Review
 
-https://youtu.be/T4pwHb6YT5c
+[Watch Code Review Video](https://youtu.be/T4pwHb6YT5c)
 
 The code review evaluates the original HotSpot application, identifies design limitations, and establishes the enhancement plan completed throughout CS-499.
 
 ---
 
-# Original Artifact
+## Original Artifact
 
-docs/original-artifact.md
+[View Original Artifact](docs/original-artifact.md)
 
 The original HotSpot Android application served as the foundation for all enhancements.
 
@@ -32,9 +32,9 @@ The original HotSpot Android application served as the foundation for all enhanc
 
 # Artifact Enhancements
 
-## Software Engineering and Design
+### Software Design and Engineering
 
-docs/module1-software-design.md
+[View Software Design Enhancement](docs/module1-software-design.md)
 
 Enhancements:
 
@@ -48,7 +48,7 @@ Enhancements:
 
 ## Algorithms and Data Structures
 
-docs/module2-algorithms.md
+[View algorithms Enhancement](docs/module2-algorithms.md)
 
 Enhancements:
 
@@ -68,7 +68,7 @@ Complexities:
 
 ## Databases
 
-docs/module3-databases.md
+[View database Enhancement](docs/module3-databases.md)
 
 Enhancements:
 
@@ -83,7 +83,7 @@ Enhancements:
 
 # Testing and Validation
 
-docs/testing-validation.md
+[View testing validation](docs/testing-validation.md)
 
 Implemented automated tests covering:
 
