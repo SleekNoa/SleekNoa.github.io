@@ -4,37 +4,27 @@
 
 The original artifact selected for this capstone project is the HotSpot Android application developed during CS-360: Mobile Architecture and Programming.
 
-The original implementation provided:
-
-- User account creation and login
-- Event creation and management
-- Alert notifications
-- SQLite database storage
-- Android RecyclerView interfaces
-- Navigation between application features
-
-This artifact served as the foundation for all software engineering, algorithms and data structures, and database enhancements completed throughout CS-499.
-
----
-
-## Original Artifact Download
+## Download Original Artifact
 
 [Download Original HotSpot Artifact](../asset/HotSpot-Original.zip)
 
----
+## Original Functionality
 
-## Original Application Screenshots
+- User login and account creation
+- Event creation and management
+- Alert notifications
+- SQLite persistence
+- RecyclerView displays
+
+## Original Application
 
 ![Original Home Screen](../asset/hotspot-home-screen.jpg)
 
-The original application provided event management functionality but lacked:
+## Limitations Identified
 
-- Session management
-- User ownership enforcement
-- Search functionality
-- Alert prioritization
-- Password hashing
-- Database indexing
-- Automated testing
-
-These limitations became the focus of the enhancements implemented throughout the capstone project.
+- Direct database access from activities
+- Plaintext password storage
+- No ownership enforcement
+- No search functionality
+- No sorting functionality
+- No session management
