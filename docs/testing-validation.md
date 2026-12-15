@@ -59,7 +59,9 @@ The final implementation introduced search debouncing.
 Example:
 
 0 ms: User enters "c"
+
 200 ms: User enters "a"
+
 400 ms: User enters "t"
 
 Without debouncing:
